@@ -1,25 +1,399 @@
 {
   "meta": {
     "pack": "wellness-genz",
-    "generated_at": "2026-12-10T15:03:27.355658+00:00",
-    "live_count": 74,
+    "generated_at": "2026-12-11T07:55:41.302531+00:00",
+    "live_count": 68,
     "schema_version": 1,
     "pipeline": "fetch_feed.py (no-AI)",
     "dead_feeds": [],
     "stats": {
-      "fetched": 390,
-      "kept": 74,
+      "fetched": 391,
+      "kept": 68,
       "feeds_ok": 12,
       "feeds_dead": 0
     }
   },
   "stories": [
     {
+      "id": "2026-12-11-they-moved-the-goalposts-how-uk-earned-settlemen",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:38.165919+00:00",
+      "last_updated": "2026-12-11T07:55:38.165928+00:00",
+      "headline": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
+      "summary": "Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futuresPeople who are close to gaining the right to remain in the UK permanently say they are stuck in limbo, deferring putting down roots and having children due to…",
+      "category": null,
+      "topic_tags": [
+        "mental health"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration",
+          "outlet": "The Guardian — Health",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: The Guardian — Health)",
+      "caveats": null,
+      "score": 5.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-11T06:00:48+00:00"
+      },
+      "keyword_hits": [
+        "mental health"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-stem-cell-clinic-warned-by-fda",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200425+00:00",
+      "last_updated": "2026-12-11T07:55:39.200433+00:00",
+      "headline": "Stem Cell Clinic Warned by FDA",
+      "summary": "(MedPage Today) -- The FDA sent a warning letter to a Georgia stem cell and wellness company that, about a decade ago, was at the center of a lawsuit brought by a woman who said she went blind after getting stem cell injections there. FDA's Center...",
+      "category": null,
+      "topic_tags": [
+        "wellness"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/publichealthpolicy/publichealth/124227",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 5.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T21:51:25+00:00"
+      },
+      "keyword_hits": [
+        "wellness"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-mystery-respiratory-illness-md-on-mindy-kaling-s",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200513+00:00",
+      "last_updated": "2026-12-11T07:55:39.200515+00:00",
+      "headline": "Mystery Respiratory Illness? MD on Mindy Kaling's GLP-1 Reveal; Light Show in the OR",
+      "summary": "(MedPage Today) -- The following contains links to social media websites including Bluesky, X, TikTok, Instagram, Facebook, and LinkedIn. Is there a mystery illness going around? \"The short answer is no,\" said epidemiologist Katelyn Jetelina...",
+      "category": null,
+      "topic_tags": [
+        "social media"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/popmedicine/popmedicine/124223",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 5.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T20:04:17+00:00"
+      },
+      "keyword_hits": [
+        "social media"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-do-mosquitoes-like-beer-drinkers-shun-sunscreen",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:37.799450+00:00",
+      "last_updated": "2026-12-11T07:55:37.799457+00:00",
+      "headline": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+      "summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
+      "category": null,
+      "topic_tags": [
+        "study",
+        "research"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+          "outlet": "NPR Health",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: NPR Health)",
+      "caveats": null,
+      "score": 7.0,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 7,
+        "published": "2026-12-10T19:01:50+00:00"
+      },
+      "keyword_hits": [
+        "study",
+        "research"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-potentially-practice-changing-results-in-early-b",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200607+00:00",
+      "last_updated": "2026-12-11T07:55:39.200609+00:00",
+      "headline": "Potentially Practice-Changing Results in Early Breast Cancer",
+      "summary": "(MedPage Today) -- SAN ANTONIO -- Women with early HER2-positive breast cancer undetectable after chemotherapy and anti-HER2-based therapy may be able to avoid surgery, according to a single-arm confirmatory study from Japan. Among nearly 200...",
+      "category": null,
+      "topic_tags": [
+        "therapy",
+        "study"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/meetingcoverage/sabcs/124221",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 7.0,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 7,
+        "published": "2026-12-10T18:56:45+00:00"
+      },
+      "keyword_hits": [
+        "therapy",
+        "study"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-jacky-liang-s-murder-may-be-a-turning-point-for",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200655+00:00",
+      "last_updated": "2026-12-11T07:55:39.200656+00:00",
+      "headline": "Jacky Liang's Murder May Be a Turning Point for Asian Mental Health",
+      "summary": "(MedPage Today) -- I'd heard my father's stories of racism -- how they called his mother \"Chinese pig\" as she picked up their trash when Hong Kong was still a British protectorate, the surprised indignance on some faces when they realized he...",
+      "category": null,
+      "topic_tags": [
+        "mental health"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/opinion/second-opinions/124218",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 5.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T16:34:59+00:00"
+      },
+      "keyword_hits": [
+        "mental health"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-year-of-trastuzumab-still-the-standard-in-early",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200724+00:00",
+      "last_updated": "2026-12-11T07:55:39.200725+00:00",
+      "headline": "Year of Trastuzumab Still the Standard in Early HER2 Breast Cancer -- For Now",
+      "summary": "(MedPage Today) -- SAN ANTONIO -- A year of trastuzumab (Herceptin), added to chemotherapy, remains the standard of care for early HER2-positive breast cancer -- at least for the time being, investigators in a meta-analysis concluded. Data...",
+      "category": null,
+      "topic_tags": [
+        "therapy"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/meetingcoverage/sabcs/124216",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 6.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T16:09:46+00:00"
+      },
+      "keyword_hits": [
+        "therapy"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-more-smartphone-time-more-pain-large-study-finds",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200766+00:00",
+      "last_updated": "2026-12-11T07:55:39.200767+00:00",
+      "headline": "More Smartphone Time, More Pain, Large Study Finds",
+      "summary": "(MedPage Today) -- People who used smartphones for extended periods were more likely to develop back pain, limb or joint pain, or headaches, a longitudinal study of nearly 14,000 people in Japan showed. Compared with those who used a smartphone...",
+      "category": null,
+      "topic_tags": [
+        "study"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/neurology/painmanagement/124212",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 5.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T16:00:00+00:00"
+      },
+      "keyword_hits": [
+        "study"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-diets-for-crohn-s-disease-problems-in-mash-trial",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.200810+00:00",
+      "last_updated": "2026-12-11T07:55:39.200812+00:00",
+      "headline": "Diets for Crohn's Disease; Problems in MASH Trial; Long-Term Data on Teduglutide",
+      "summary": "(MedPage Today) -- Certain diets may help manage Crohn's disease, according to a systematic review and meta-analysis, but that same evidence is lacking in ulcerative colitis. (Clinical Gastroenterology and Hepatology) In ulcerative colitis patients...",
+      "category": null,
+      "topic_tags": [
+        "diet"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.medpagetoday.com/gastroenterology/generalgastroenterology/124215",
+          "outlet": "MedPageToday",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
+      "caveats": null,
+      "score": 6.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T15:48:35+00:00"
+      },
+      "keyword_hits": [
+        "diet"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-10-thc-drinks-are-everywhere-and-about-to-become-il",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:39.792547+00:00",
+      "last_updated": "2026-12-11T07:55:39.792554+00:00",
+      "headline": "THC drinks are everywhere—and about to become illegal. Here’s what to know",
+      "summary": "Experts say we need more research and regulation of these beverages, but the drinks are here to stay",
+      "category": null,
+      "topic_tags": [
+        "research"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.scientificamerican.com/article/thc-drinks-are-everywhere-and-about-to-become-illegal-heres-what-to-know/",
+          "outlet": "Scientific American — Health",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: Scientific American — Health)",
+      "caveats": null,
+      "score": 5.9,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 5,
+        "published": "2026-12-10T15:37:00+00:00"
+      },
+      "keyword_hits": [
+        "research"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
       "id": "2026-12-10-stat-pharmalittle-we-re-reading-about-sanofi-r-d",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.794997+00:00",
-      "last_updated": "2026-12-10T15:03:25.795006+00:00",
+      "first_seen": "2026-12-11T07:55:39.347075+00:00",
+      "last_updated": "2026-12-11T07:55:39.347083+00:00",
       "headline": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
       "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
       "category": null,
@@ -49,14 +423,14 @@
         "therapy"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-have-we-forgotten-how-to-be-mad-in-real-life-let",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.988353+00:00",
-      "last_updated": "2026-12-10T15:03:24.988365+00:00",
+      "first_seen": "2026-12-11T07:55:38.166162+00:00",
+      "last_updated": "2026-12-11T07:55:38.166164+00:00",
       "headline": "Have we forgotten how to be mad in real life? Let me take something personally, for the love of God | Johanna Cosgrove",
       "summary": "Sure, the air on the high road is fresh, but there’s a place for old-fashioned human fury. Let me live, laugh, rage!It’s not hard, in 2026, to find something to be angry about. Politics! The economy! A live-streamed genocide! A random person espousing an opinion in a 10-second clip!One swipe of a social media scroll…",
       "category": null,
@@ -86,14 +460,14 @@
         "social media"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-bmi-and-waist-size-changing-in-opposite-directio",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.847730+00:00",
-      "last_updated": "2026-12-10T15:03:26.847738+00:00",
+      "first_seen": "2026-12-11T07:55:40.692678+00:00",
+      "last_updated": "2026-12-11T07:55:40.692686+00:00",
       "headline": "BMI and waist size changing in opposite directions may be a red flag",
       "summary": "Decreases in BMI accompanied by increases in waist circumference, and vice versa, were associated with higher death rates in a long-term study of older people than either measurement changing on its own – for mysterious reasons",
       "category": null,
@@ -123,14 +497,14 @@
         "study"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-scientists-link-popular-childhood-foods-to-anxie",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.430512+00:00",
-      "last_updated": "2026-12-10T15:03:25.430514+00:00",
+      "first_seen": "2026-12-11T07:55:38.727191+00:00",
+      "last_updated": "2026-12-11T07:55:38.727192+00:00",
       "headline": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
       "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral development.",
       "category": null,
@@ -170,14 +544,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-the-secret-to-better-brain-stimulation-may-be-al",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.430562+00:00",
-      "last_updated": "2026-12-10T15:03:25.430563+00:00",
+      "first_seen": "2026-12-11T07:55:38.727249+00:00",
+      "last_updated": "2026-12-11T07:55:38.727251+00:00",
       "headline": "The secret to better brain stimulation may be all in the timing",
       "summary": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent and precise.",
       "category": null,
@@ -213,14 +587,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-our-obsession-with-perfect-sleep-may-be-what-s-k",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.430450+00:00",
-      "last_updated": "2026-12-10T15:03:25.430460+00:00",
+      "first_seen": "2026-12-11T07:55:38.727119+00:00",
+      "last_updated": "2026-12-11T07:55:38.727128+00:00",
       "headline": "Our obsession with perfect sleep may be what’s keeping us awake",
       "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our…",
       "category": null,
@@ -258,14 +632,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-a-popular-superfood-could-help-fight-vitamin-b12",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578036+00:00",
-      "last_updated": "2026-12-10T15:03:25.578037+00:00",
+      "first_seen": "2026-12-11T07:55:39.005167+00:00",
+      "last_updated": "2026-12-11T07:55:39.005169+00:00",
       "headline": "A popular superfood could help fight vitamin B12 deficiency",
       "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
       "category": null,
@@ -295,14 +669,14 @@
         "nutrition"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-stat-alzheimer-s-research-success-brings-hope-to",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.795095+00:00",
-      "last_updated": "2026-12-10T15:03:25.795096+00:00",
+      "first_seen": "2026-12-11T07:55:39.347187+00:00",
+      "last_updated": "2026-12-11T07:55:39.347189+00:00",
       "headline": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
       "summary": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.",
       "category": null,
@@ -332,14 +706,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-a-mystery-winter-virus-ultra-processed-foods-mil",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.988529+00:00",
-      "last_updated": "2026-12-10T15:03:24.988531+00:00",
+      "first_seen": "2026-12-11T07:55:38.166349+00:00",
+      "last_updated": "2026-12-11T07:55:38.166351+00:00",
       "headline": "A ‘mystery’ winter virus? Ultra-processed foods, Milky Way discoveries – podcast",
       "summary": "Ian Sample joins Madeleine Finlay for a roundup of three science stories you need to know about this week, including why social media is awash with claims of a ‘mystery’ virus that’s not flu or Covid-19. Also on the agenda is a new definition of ultra-processed foods recently announced by the US health secretary,…",
       "category": null,
@@ -369,14 +743,14 @@
         "social media"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-the-next-big-weight-loss-drug-is-already-raising",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.577954+00:00",
-      "last_updated": "2026-12-10T15:03:25.577964+00:00",
+      "first_seen": "2026-12-11T07:55:39.005072+00:00",
+      "last_updated": "2026-12-11T07:55:39.005081+00:00",
       "headline": "The next big weight-loss drug is already raising unexpected safety questions",
       "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern…",
       "category": null,
@@ -406,14 +780,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-10-is-it-safe-for-teens-to-lift-weights-what-the-ev",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.237498+00:00",
-      "last_updated": "2026-12-10T15:03:25.237499+00:00",
+      "first_seen": "2026-12-11T07:55:38.373256+00:00",
+      "last_updated": "2026-12-11T07:55:38.373266+00:00",
       "headline": "Is it safe for teens to lift weights? What the evidence says",
       "summary": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
       "category": null,
@@ -443,14 +817,14 @@
         "teens"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-09-trop2-drug-bests-chemo-for-triple-negative-breas",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.693809+00:00",
-      "last_updated": "2026-12-10T15:03:25.693817+00:00",
+      "first_seen": "2026-12-11T07:55:39.200920+00:00",
+      "last_updated": "2026-12-11T07:55:39.200922+00:00",
       "headline": "TROP2 Drug Bests Chemo for Triple-Negative Breast Cancer in First-Line",
       "summary": "(MedPage Today) -- SAN ANTONIO -- Patients with advanced triple-negative breast cancer (TNBC) lived twice as long without disease progression with a TROP2-targeted antibody-drug conjugate (ADC) compared with chemotherapy, a large randomized trial...",
       "category": null,
@@ -486,8 +860,8 @@
       "id": "2026-12-09-til-tailored-triple-negative-breast-cancer-treat",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.693865+00:00",
-      "last_updated": "2026-12-10T15:03:25.693866+00:00",
+      "first_seen": "2026-12-11T07:55:39.200963+00:00",
+      "last_updated": "2026-12-11T07:55:39.200964+00:00",
       "headline": "TIL-Tailored Triple-Negative Breast Cancer Treatment Effective in Mid-Stage Trial",
       "summary": "(MedPage Today) -- SAN ANTONIO -- Neoadjuvant chemoimmunotherapy tailored by stromal tumor-infiltrating lymphocyte (TIL) enrichment and MRI response may be effective in triple-negative breast cancer (TNBC), the phase II NeoTRACT trial suggested...",
       "category": null,
@@ -523,8 +897,8 @@
       "id": "2026-12-09-study-finds-retraining-the-brain-could-help-thos",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.853516+00:00",
-      "last_updated": "2026-12-10T15:03:24.853525+00:00",
+      "first_seen": "2026-12-11T07:55:37.799536+00:00",
+      "last_updated": "2026-12-11T07:55:37.799538+00:00",
       "headline": "Study finds retraining the brain could help those with chronic pain",
       "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may help.",
       "category": null,
@@ -566,8 +940,8 @@
       "id": "2026-12-09-peripheral-nerve-function-linked-to-mortality-ri",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.693905+00:00",
-      "last_updated": "2026-12-10T15:03:25.693906+00:00",
+      "first_seen": "2026-12-11T07:55:39.201004+00:00",
+      "last_updated": "2026-12-11T07:55:39.201005+00:00",
       "headline": "Peripheral Nerve Function Linked to Mortality Risk",
       "summary": "(MedPage Today) -- Peripheral nerve impairment was common in older adults and was tied to a higher total mortality risk, a longitudinal cohort study showed. Half of participants had at least one sensory nerve impairment, and 31.1% had at least...",
       "category": null,
@@ -603,8 +977,8 @@
       "id": "2026-12-09-stat-novartis-ceo-believes-deaths-in-car-t-trial",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.795236+00:00",
-      "last_updated": "2026-12-10T15:03:25.795238+00:00",
+      "first_seen": "2026-12-11T07:55:39.347339+00:00",
+      "last_updated": "2026-12-11T07:55:39.347340+00:00",
       "headline": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
       "summary": "Novartis believes three deaths that occurred in studies of its CAR-T therapy for autoimmune conditions were not due to the treatment’s manufacturing process, as has been theorized.",
       "category": null,
@@ -637,159 +1011,11 @@
       "is_new": false
     },
     {
-      "id": "2026-12-09-are-3-year-med-school-grads-ready-for-residency",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.693982+00:00",
-      "last_updated": "2026-12-10T15:03:25.693983+00:00",
-      "headline": "Are 3-Year Med School Grads Ready for Residency?",
-      "summary": "(MedPage Today) -- Graduates of accelerated medical degree programs had similar performance evaluations in early residency as their peers who attended traditional 4-year programs, a cross-sectional study showed. The vast majority of all graduates...",
-      "category": null,
-      "topic_tags": [
-        "study"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/hospitalbasedmedicine/graduatemedicaleducation/124203",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-09T17:58:12+00:00"
-      },
-      "keyword_hits": [
-        "study"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-09-the-trouble-with-hollywood-s-wellness-drip-fixat",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.694037+00:00",
-      "last_updated": "2026-12-10T15:03:25.694038+00:00",
-      "headline": "The Trouble With Hollywood's Wellness Drip Fixation",
-      "summary": "(MedPage Today) -- Hungover? Low sex drive? Exhausted? Hollywood has joined the burgeoning \"wellness\" industry in promoting the misguided notion that sticking a needle in your arm is the pathway to better health. In his wonderful new novel \"Hollywood...",
-      "category": null,
-      "topic_tags": [
-        "wellness"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/popmedicine/popmedicine/124201",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-09T17:27:13+00:00"
-      },
-      "keyword_hits": [
-        "wellness"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-09-do-non-biologics-have-a-place-in-sjogren-s-disea",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.694163+00:00",
-      "last_updated": "2026-12-10T15:03:25.694164+00:00",
-      "headline": "Do Non-Biologics Have a Place in Sjogren's Disease Treatment?",
-      "summary": "(MedPage Today) -- In this exclusive roundtable video from MedPage Today, three rheumatology experts discuss treatment strategies for Sjögren's disease and new approaches for measuring treatment response, highlighting research presented at...",
-      "category": null,
-      "topic_tags": [
-        "research"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/meetingcoverage/acrexpertroundtable/124196",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-09T16:28:08+00:00"
-      },
-      "keyword_hits": [
-        "research"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-09-targeted-c-diff-screening-linked-to-fewer-hospit",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.694199+00:00",
-      "last_updated": "2026-12-10T15:03:25.694200+00:00",
-      "headline": "Targeted C. Diff Screening Linked to Fewer Hospital-Acquired Infections",
-      "summary": "(MedPage Today) -- Implementation of targeted screening for asymptomatic Clostridioides difficile among high-risk patients was associated with a reduction in hospital-acquired infections, according to a single-center retrospective study. During...",
-      "category": null,
-      "topic_tags": [
-        "study"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/hospitalbasedmedicine/infectioncontrol/124195",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-09T16:20:59+00:00"
-      },
-      "keyword_hits": [
-        "study"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
       "id": "2026-12-09-stat-data-issues-thwart-plans-for-closely-watche",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.795294+00:00",
-      "last_updated": "2026-12-10T15:03:25.795295+00:00",
+      "first_seen": "2026-12-11T07:55:39.347430+00:00",
+      "last_updated": "2026-12-11T07:55:39.347432+00:00",
       "headline": "STAT+: Data issues thwart plans for closely watched MASH drug",
       "summary": "Inventiva said that analyses from a study of its experimental MASH drug “cannot be reliably interpreted,” leading its shares to plunge in after-hours trading.",
       "category": null,
@@ -825,8 +1051,8 @@
       "id": "2026-12-09-sausage-dogs-and-other-breeds-have-a-far-more-an",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.166733+00:00",
-      "last_updated": "2026-12-10T15:03:26.166742+00:00",
+      "first_seen": "2026-12-11T07:55:39.792696+00:00",
+      "last_updated": "2026-12-11T07:55:39.792698+00:00",
       "headline": "Sausage dogs and other breeds have a far more ancient lineage than we thought",
       "summary": "An ancient DNA study traces the roots of several modern dog lineages far beyond their pedigrees",
       "category": null,
@@ -862,8 +1088,8 @@
       "id": "2026-12-09-popular-salty-snacks-linked-to-32-higher-risk-of",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578260+00:00",
-      "last_updated": "2026-12-10T15:03:25.578261+00:00",
+      "first_seen": "2026-12-11T07:55:39.005426+00:00",
+      "last_updated": "2026-12-11T07:55:39.005428+00:00",
       "headline": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
       "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were linked to a dramatically lower risk of Crohn’s disease.",
       "category": null,
@@ -899,8 +1125,8 @@
       "id": "2026-12-09-advocates-push-to-delay-snap-cuts-as-states-brac",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.988727+00:00",
-      "last_updated": "2026-12-10T15:03:24.988728+00:00",
+      "first_seen": "2026-12-11T07:55:38.166597+00:00",
+      "last_updated": "2026-12-11T07:55:38.166599+00:00",
       "headline": "Advocates push to delay Snap cuts as states brace for billions in costs",
       "summary": "Trump’s One Big Beautiful Bill Act shifted the food assistance program’s costs to the states, while new rules could further restrict eligibility for millions of recipientsAdvocates for the poor are lobbying to delay major federal cuts to the country’s largest food assistance program, the Supplemental Nutrition…",
       "category": null,
@@ -933,54 +1159,11 @@
       "is_new": false
     },
     {
-      "id": "2026-12-09-mum-blames-son-s-accidental-overdose-death-on-ch",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.237418+00:00",
-      "last_updated": "2026-12-10T15:03:25.237419+00:00",
-      "headline": "Mum blames son's accidental overdose death on ChatGPT",
-      "summary": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
-      "category": null,
-      "topic_tags": [
-        "mental health"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.bbc.co.uk/news/videos/cq7725mrj0d5o?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC Health",
-          "tier": 2,
-          "role": "origin"
-        },
-        {
-          "url": "https://www.bbc.co.uk/news/videos/cq7725mrj0d5o?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC Health",
-          "tier": 2,
-          "role": "corroboration"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: BBC Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-09T10:00:42+00:00"
-      },
-      "keyword_hits": [
-        "mental health"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
       "id": "2026-12-09-the-truth-about-dried-fruit-healthy-snack-or-des",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.988787+00:00",
-      "last_updated": "2026-12-10T15:03:24.988789+00:00",
+      "first_seen": "2026-12-11T07:55:38.166668+00:00",
+      "last_updated": "2026-12-11T07:55:38.166670+00:00",
       "headline": "The truth about dried fruit: healthy snack or desiccated disaster? Nine things you need to know",
       "summary": "We should all be eating plenty of plants, but dried fruit is sometimes compared to a bag of sweets. Here is how to make it part of a wholesome diet, including how much to consume, and which varieties are the most beneficialDoes a packet of dried mango give you all the benefits of the fresh fruit without the mess? Or…",
       "category": null,
@@ -1016,8 +1199,8 @@
       "id": "2026-12-09-breakthrough-drug-reverses-signs-of-skin-aging-a",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578090+00:00",
-      "last_updated": "2026-12-10T15:03:25.578091+00:00",
+      "first_seen": "2026-12-11T07:55:39.005233+00:00",
+      "last_updated": "2026-12-11T07:55:39.005234+00:00",
       "headline": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
       "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the…",
       "category": null,
@@ -1053,8 +1236,8 @@
       "id": "2026-12-09-five-minutes-of-vigorous-activity-a-day-linked-t",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.988840+00:00",
-      "last_updated": "2026-12-10T15:03:24.988841+00:00",
+      "first_seen": "2026-12-11T07:55:38.166729+00:00",
+      "last_updated": "2026-12-11T07:55:38.166731+00:00",
       "headline": "Five minutes of vigorous activity a day linked to 50% lower risk of dementia",
       "summary": "Short bursts of everyday activities such as climbing stairs or carrying heavy shopping could help protect brain health, study suggestsJust five minutes a day of vigorous activity such as climbing stairs, walking briskly or carrying heavy shopping may lower the risk of dementia by up to 50%, a study suggests.Current…",
       "category": null,
@@ -1090,8 +1273,8 @@
       "id": "2026-12-09-it-s-the-first-study-to-gauge-what-actually-happ",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.853722+00:00",
-      "last_updated": "2026-12-10T15:03:24.853724+00:00",
+      "first_seen": "2026-12-11T07:55:37.799653+00:00",
+      "last_updated": "2026-12-11T07:55:37.799655+00:00",
       "headline": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
       "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
       "category": null,
@@ -1126,124 +1309,11 @@
       "is_new": false
     },
     {
-      "id": "2026-12-08-brief-bursts-of-vigorous-activity-tied-to-lower",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.694292+00:00",
-      "last_updated": "2026-12-10T15:03:25.694293+00:00",
-      "headline": "Brief Bursts of Vigorous Activity Tied to Lower Dementia Risk",
-      "summary": "(MedPage Today) -- Brief bursts of daily vigorous activity -- stair climbing, brisk walking, or carrying groceries at a faster pace -- were tied to a lower risk of dementia in people who didn't exercise, U.K. Biobank data showed. A total of...",
-      "category": null,
-      "topic_tags": [
-        "exercise"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/neurology/dementia/124193",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-08T23:30:00+00:00"
-      },
-      "keyword_hits": [
-        "exercise"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-08-radiographic-pathologic-responses-vary-after-sys",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.694348+00:00",
-      "last_updated": "2026-12-10T15:03:25.694349+00:00",
-      "headline": "Radiographic, Pathologic Responses Vary After Systemic Therapy in Urothelial Cancer",
-      "summary": "(MedPage Today) -- SAN DIEGO -- Radiographic complete responses after systemic treatment with enfortumab vedotin (EV, Padcev) and pembrolizumab (Keytruda) failed to correspond with those determined on pathology in patients with advanced or metastatic...",
-      "category": null,
-      "topic_tags": [
-        "therapy"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/meetingcoverage/suo/124191",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-08T19:56:03+00:00"
-      },
-      "keyword_hits": [
-        "therapy"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-08-sleep-wake-patterns-flag-dementia-risk-gbs-after",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.694385+00:00",
-      "last_updated": "2026-12-10T15:03:25.694386+00:00",
-      "headline": "Sleep-Wake Patterns Flag Dementia Risk; GBS After RSV Vax; Parkinson's and Cycling",
-      "summary": "(MedPage Today) -- Sleep-wake patterns were tied to dementia risk in older adults, with three profiles associated with higher risk or faster cognitive decline. (JAMA Network Open) Physical exercise promoted memory improvements through extracellular...",
-      "category": null,
-      "topic_tags": [
-        "sleep",
-        "exercise"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.medpagetoday.com/neurology/generalneurology/124190",
-          "outlet": "MedPageToday",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: MedPageToday)",
-      "caveats": null,
-      "score": 7.0,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 7,
-        "published": "2026-12-08T19:37:45+00:00"
-      },
-      "keyword_hits": [
-        "sleep",
-        "exercise"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
       "id": "2026-12-08-spacex-s-tennessee-data-center-emits-far-more-po",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.166860+00:00",
-      "last_updated": "2026-12-10T15:03:26.166862+00:00",
+      "first_seen": "2026-12-11T07:55:39.792852+00:00",
+      "last_updated": "2026-12-11T07:55:39.792854+00:00",
       "headline": "SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show",
       "summary": "Power-hungry data centers are popping up all around the U.S. Researchers are now using satellite measurements to estimate some of the gas emissions from such projects—with worrisome results",
       "category": null,
@@ -1279,8 +1349,8 @@
       "id": "2026-12-08-swarm-of-injectable-pacemakers-could-regulate-he",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.847821+00:00",
-      "last_updated": "2026-12-10T15:03:26.847823+00:00",
+      "first_seen": "2026-12-11T07:55:40.692790+00:00",
+      "last_updated": "2026-12-11T07:55:40.692792+00:00",
       "headline": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
       "summary": "Pacemakers are generally safe, but can cause clots and infections. A study in a rat's heart suggests that injecting thousands of particles that regulate how it beats is an even less risky approach",
       "category": null,
@@ -1316,8 +1386,8 @@
       "id": "2026-12-08-anthropic-researcher-claims-to-have-toppled-seve",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.166983+00:00",
-      "last_updated": "2026-12-10T15:03:26.166984+00:00",
+      "first_seen": "2026-12-11T07:55:39.793001+00:00",
+      "last_updated": "2026-12-11T07:55:39.793002+00:00",
       "headline": "Anthropic researcher claims to have toppled several of math’s most famous problems",
       "summary": "Levent Alpöge, who proved the Riemann hypothesis in November, has not released any of the new claimed proofs. If verified, they would reform the entire landscape of number theory",
       "category": null,
@@ -1353,8 +1423,8 @@
       "id": "2026-12-08-ai-reveals-a-hidden-weakness-in-the-deadliest-fo",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.430691+00:00",
-      "last_updated": "2026-12-10T15:03:25.430692+00:00",
+      "first_seen": "2026-12-11T07:55:38.727422+00:00",
+      "last_updated": "2026-12-11T07:55:38.727423+00:00",
       "headline": "AI reveals a hidden weakness in the deadliest form of brain cancer",
       "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
       "category": null,
@@ -1398,8 +1468,8 @@
       "id": "2026-12-08-scientists-discover-the-body-s-hidden-off-switch",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578529+00:00",
-      "last_updated": "2026-12-10T15:03:25.578530+00:00",
+      "first_seen": "2026-12-11T07:55:39.005714+00:00",
+      "last_updated": "2026-12-11T07:55:39.005716+00:00",
       "headline": "Scientists discover the body’s hidden “off switch” for inflammation",
       "summary": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions. The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as…",
       "category": null,
@@ -1435,8 +1505,8 @@
       "id": "2026-12-08-people-with-dementia-who-carry-extra-weight-may",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.430650+00:00",
-      "last_updated": "2026-12-10T15:03:25.430651+00:00",
+      "first_seen": "2026-12-11T07:55:38.727357+00:00",
+      "last_updated": "2026-12-11T07:55:38.727358+00:00",
       "headline": "People with dementia who carry extra weight may live longer",
       "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
       "category": null,
@@ -1475,350 +1545,11 @@
       "is_new": false
     },
     {
-      "id": "2026-12-08-popular-sweeteners-may-have-hidden-effects-that",
+      "id": "2026-12-11-obesity-linked-to-increased-perimenopause-sympto",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578348+00:00",
-      "last_updated": "2026-12-10T15:03:25.578349+00:00",
-      "headline": "Popular sweeteners may have hidden effects that last for generations",
-      "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety…",
-      "category": null,
-      "topic_tags": [
-        "gut"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-          "outlet": "ScienceDaily — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: ScienceDaily — Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-08T04:37:14+00:00"
-      },
-      "keyword_hits": [
-        "gut"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-08-allow-scientists-to-experiment-on-more-advanced",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.237279+00:00",
-      "last_updated": "2026-12-10T15:03:25.237289+00:00",
-      "headline": "Allow scientists to experiment on more advanced embryos, says major report",
-      "summary": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
-      "category": null,
-      "topic_tags": [
-        "study"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: BBC Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-08T00:28:25+00:00"
-      },
-      "keyword_hits": [
-        "study"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-08-extend-14-day-limit-on-embryo-research-to-30-day",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.847874+00:00",
-      "last_updated": "2026-12-10T15:03:26.847875+00:00",
-      "headline": "Extend 14-day limit on embryo research to 30 days, says ethics body",
-      "summary": "Most countries don't permit research on human embryos to continue beyond 14 days, but the limit should be extended to 30 days, says the Nuffield Council on Bioethics in the UK",
-      "category": null,
-      "topic_tags": [
-        "research"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-          "outlet": "New Scientist — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: New Scientist — Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-08T00:01:00+00:00"
-      },
-      "keyword_hits": [
-        "research"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-07-almost-one-in-10-people-affected-by-lower-back-p",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:24.989053+00:00",
-      "last_updated": "2026-12-10T15:03:24.989055+00:00",
-      "headline": "Almost one in 10 people affected by lower back pain, global study shows",
-      "summary": "Number living with condition grows 64% between 1990-2023, driven by obesity, poor diet and sedentary lifestylesThe number of people affected by lower back pain worldwide has increased by 64% to 635 million, with women hardest hit, according to the most comprehensive study of its kind.Lower back pain is the world’s…",
-      "category": null,
-      "topic_tags": [
-        "diet",
-        "study"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.theguardian.com/society/2026/dec/07/one-in-10-people-globally-affected-by-lower-back-pain",
-          "outlet": "The Guardian — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: The Guardian — Health)",
-      "caveats": null,
-      "score": 7.0,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 7,
-        "published": "2026-12-07T23:30:43+00:00"
-      },
-      "keyword_hits": [
-        "diet",
-        "study"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-07-ancient-grain-packed-with-iron-reveals-surprisin",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578620+00:00",
-      "last_updated": "2026-12-10T15:03:25.578621+00:00",
-      "headline": "Ancient grain packed with iron reveals surprising gut health benefits",
-      "summary": "An ancient grain enriched with nearly three times more iron appears to strengthen the gut's natural defenses without the harmful microbial disruptions associated with iron supplements. The findings suggest that naturally nutrient-rich crops could offer a promising way to combat iron deficiency while supporting gut…",
-      "category": null,
-      "topic_tags": [
-        "gut"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
-          "outlet": "ScienceDaily — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: ScienceDaily — Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-07T22:39:31+00:00"
-      },
-      "keyword_hits": [
-        "gut"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-07-this-little-known-green-fruit-could-help-lower-b",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:25.578675+00:00",
-      "last_updated": "2026-12-10T15:03:25.578676+00:00",
-      "headline": "This little-known green fruit could help lower blood pressure",
-      "summary": "A six-month clinical trial has revealed an unexpected potential health benefit of feijoa, a fruit packed with biologically active compounds. Although researchers found no meaningful improvements in weight loss or blood sugar control, participants consuming feijoa powder experienced greater reductions in systolic blood…",
-      "category": null,
-      "topic_tags": [
-        "research"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm",
-          "outlet": "ScienceDaily — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: ScienceDaily — Health)",
-      "caveats": null,
-      "score": 6.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-07T21:42:49+00:00"
-      },
-      "keyword_hits": [
-        "research"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-07-vagus-nerve-stimulation-may-reduce-epilepsy-seiz",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.847905+00:00",
-      "last_updated": "2026-12-10T15:03:26.847906+00:00",
-      "headline": "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
-      "summary": "Vagus nerve stimulation can prevent seizures in people with epilepsy, and now we may have a clearer idea of how it works",
-      "category": null,
-      "topic_tags": [
-        "gut",
-        "microbiome"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-          "outlet": "New Scientist — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: New Scientist — Health)",
-      "caveats": null,
-      "score": 7.0,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 7,
-        "published": "2026-12-07T17:00:00+00:00"
-      },
-      "keyword_hits": [
-        "gut",
-        "microbiome"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-07-why-the-health-benefits-of-sleep-divorce-are-not",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.847944+00:00",
-      "last_updated": "2026-12-10T15:03:26.847945+00:00",
-      "headline": "Why the health benefits of ‘sleep divorce’ are not what they seem",
-      "summary": "More people than ever are sleeping alone, but that may not be a good thing. Now, research is revealing what many have long known – the upsides of snoozing with our nearest and dearest",
-      "category": null,
-      "topic_tags": [
-        "sleep",
-        "research"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-          "outlet": "New Scientist — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: New Scientist — Health)",
-      "caveats": null,
-      "score": 7.0,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 7,
-        "published": "2026-12-07T16:00:00+00:00"
-      },
-      "keyword_hits": [
-        "sleep",
-        "research"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-07-how-venus-spun-out-into-a-scorched-hellhole",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:26.167152+00:00",
-      "last_updated": "2026-12-10T15:03:26.167153+00:00",
-      "headline": "How Venus spun out into a scorched hellhole",
-      "summary": "Venus may have once been habitable, but today it’s the worst place in the solar system. A new study hints at how the planet’s climate spun out of control—literally",
-      "category": null,
-      "topic_tags": [
-        "study"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/",
-          "outlet": "Scientific American — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: Scientific American — Health)",
-      "caveats": null,
-      "score": 6.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-07T16:00:00+00:00"
-      },
-      "keyword_hits": [
-        "study"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-10-obesity-linked-to-increased-perimenopause-sympto",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.185871+00:00",
-      "last_updated": "2026-12-10T15:03:27.185873+00:00",
+      "first_seen": "2026-12-11T07:55:41.168187+00:00",
+      "last_updated": "2026-12-11T07:55:41.168189+00:00",
       "headline": "Obesity Linked to Increased Perimenopause Symptoms, Like Night Sweats, Hot Flashes",
       "summary": "Research shows that a higher BMI may increase physical symptoms of perimenopause. Dmitrii Marchenko · Moment/Getty A study of nearly 2,000 women found that obesity was linked to more severe perimenopause symptoms, particularly physical symptoms. Anxiety and depression were more strongly associated with overall symptom…",
       "category": null,
@@ -1854,14 +1585,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-low-calorie-diet-and-supervised-exercise-may-rev",
+      "id": "2026-12-11-low-calorie-diet-and-supervised-exercise-may-rev",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.194183+00:00",
-      "last_updated": "2026-12-10T15:03:27.194184+00:00",
+      "first_seen": "2026-12-11T07:55:41.179213+00:00",
+      "last_updated": "2026-12-11T07:55:41.179215+00:00",
       "headline": "Low-Calorie Diet and Supervised Exercise May Reverse Early Onset Type 2 Diabetes",
       "summary": "In a recent study, more than half of young adults entered remission for type 2 diabetes with lifestyle changes. Luis Alvarez · DigitalVision/Getty A new trial found that 54% of adults with early onset type 2 diabetes (diagnosed before age 45) entered remission after 6 months on a supervised low calorie diet and…",
       "category": null,
@@ -1897,14 +1628,14 @@
         "study"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-mind-games-my-secret-to-enjoying-coffee-without",
+      "id": "2026-12-11-mind-games-my-secret-to-enjoying-coffee-without",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.189819+00:00",
-      "last_updated": "2026-12-10T15:03:27.189821+00:00",
+      "first_seen": "2026-12-11T07:55:41.173510+00:00",
+      "last_updated": "2026-12-11T07:55:41.173512+00:00",
       "headline": "Mind Games: My ‘Secret’ to Enjoying Coffee Without Anxiety",
       "summary": "Adding L-theanine to your morning coffee could help relieve caffeine-induced side effects like anxiety and jitters. Oleg Breslavtsev/Moment/Getty Images This article is part of a mental health content series called “Mind Games,” in which Healthline editor Morgan Mandriota draws on personal experience and research to…",
       "category": null,
@@ -1938,14 +1669,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-high-fat-diet-linked-to-higher-colon-cancer-risk",
+      "id": "2026-12-11-high-fat-diet-linked-to-higher-colon-cancer-risk",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.191624+00:00",
-      "last_updated": "2026-12-10T15:03:27.191625+00:00",
+      "first_seen": "2026-12-11T07:55:41.175935+00:00",
+      "last_updated": "2026-12-11T07:55:41.175937+00:00",
       "headline": "High Fat Diet Linked to Higher Colon Cancer Risk, Early Research Shows",
       "summary": "Preliminary research suggests that a high fat diet may be linked to colon cancer development. LauriPatterson/E+/Getty Images Researchers say findings from a mouse study indicate that a high fat diet may increase the risk of colon cancer. The findings suggest that certain fats can alter intestinal stem cells and…",
       "category": null,
@@ -1979,14 +1710,53 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-1-in-3-infants-diagnosed-with-peanut-allergy-may",
+      "id": "2026-12-11-nearly-1-in-10-people-live-with-lower-back-pain",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.191862+00:00",
-      "last_updated": "2026-12-10T15:03:27.191863+00:00",
+      "first_seen": "2026-12-11T07:55:41.165510+00:00",
+      "last_updated": "2026-12-11T07:55:41.165517+00:00",
+      "headline": "Nearly 1 in 10 People Live With Lower Back Pain. How to Find Relief",
+      "summary": "More people are experiencing lower back pain globally, with women disproportionately affected. AJ_Watt/E+/Getty Images A new study indicates that lower back pain has increased significantly worldwide over the past three decades. The researchers say that the rise in back pain has affected women more than men. The trend…",
+      "category": null,
+      "topic_tags": [
+        "study",
+        "research"
+      ],
+      "angle_tag": "unscored",
+      "angle_line": null,
+      "angle_authenticity": null,
+      "sources": [
+        {
+          "url": "https://www.healthline.com/health-news/nearly-1-in-10-people-live-with-lower-back-pain-global-study",
+          "outlet": "Healthline News",
+          "tier": 2,
+          "role": "origin"
+        }
+      ],
+      "verification": "Source pre-vetted (Tier 2 feed: Healthline News)",
+      "caveats": null,
+      "score": 8.0,
+      "score_breakdown": {
+        "source_strength": 7,
+        "keyword_relevance": 7,
+        "published": null
+      },
+      "keyword_hits": [
+        "study",
+        "research"
+      ],
+      "generated": [],
+      "is_new": true
+    },
+    {
+      "id": "2026-12-11-1-in-3-infants-diagnosed-with-peanut-allergy-may",
+      "status": "new",
+      "pinned": false,
+      "first_seen": "2026-12-11T07:55:41.176249+00:00",
+      "last_updated": "2026-12-11T07:55:41.176250+00:00",
       "headline": "1 in 3 Infants Diagnosed With Peanut Allergy May Not Have the Condition",
       "summary": "Researchers say that an “oral food challenge” could help avoid unnecessary treatment for peanut allergies. Lauri Patterson/E+/Getty Images Over a third of infants with suspected peanut allergies did not react to peanut in an oral food challenge, according to a new study. The researchers say a history of a reaction or…",
       "category": null,
@@ -2018,14 +1788,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-glp-1s-may-help-lower-diabetes-heart-risks-bette",
+      "id": "2026-12-11-glp-1s-may-help-lower-diabetes-heart-risks-bette",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.194439+00:00",
-      "last_updated": "2026-12-10T15:03:27.194440+00:00",
+      "first_seen": "2026-12-11T07:55:41.179553+00:00",
+      "last_updated": "2026-12-11T07:55:41.179554+00:00",
       "headline": "GLP-1s May Help Lower Diabetes, Heart Risks Better Than Standard Prevention",
       "summary": "GLP-1 drugs like Ozempic and Mounjaro treated prediabetes more effectively than metformin, according to a new study. Milko/E+/Getty Images Researchers say GLP-1 medications appear to be more effective in treating prediabetes than the commonly prescribed drug metformin. They said GLP-1 drugs were also associated with a…",
       "category": null,
@@ -2057,14 +1827,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-planning-to-stop-taking-a-glp-1-here-s-how-to-ma",
+      "id": "2026-12-11-planning-to-stop-taking-a-glp-1-here-s-how-to-ma",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.189406+00:00",
-      "last_updated": "2026-12-10T15:03:27.189408+00:00",
+      "first_seen": "2026-12-11T07:55:41.172960+00:00",
+      "last_updated": "2026-12-11T07:55:41.172962+00:00",
       "headline": "Planning to Stop Taking a GLP-1? Here’s How to Maintain Weight Loss",
       "summary": "Research shows that having an “exit strategy” after stopping at GLP-1 can help maintain your weight loss. coldsnowstorm · E+/Getty A Cleveland Clinic study found that bariatric surgery and switching GLP-1 medications were associated with greater weight loss than discontinuing treatment entirely. After two years,…",
       "category": null,
@@ -2096,14 +1866,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-does-menopausal-hormone-therapy-lower-dementia-r",
+      "id": "2026-12-11-does-menopausal-hormone-therapy-lower-dementia-r",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.190644+00:00",
-      "last_updated": "2026-12-10T15:03:27.190645+00:00",
+      "first_seen": "2026-12-11T07:55:41.174615+00:00",
+      "last_updated": "2026-12-11T07:55:41.174618+00:00",
       "headline": "Does Menopausal Hormone Therapy Lower Dementia Risk? Timing and Genetics May Hold the Answer",
       "summary": "Recent research shows that MHT may be associated with better brain health later in life. SDI Productions · E+/Getty A longer reproductive life span, particularly later menopause, was associated with fewer signs of small-vessel disease in the brain, including approximately 8% lower odds of having multiple disease…",
       "category": null,
@@ -2135,14 +1905,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-energy-drinks-stimulant-supplements-linked-to-hi",
+      "id": "2026-12-11-energy-drinks-stimulant-supplements-linked-to-hi",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.193738+00:00",
-      "last_updated": "2026-12-10T15:03:27.193739+00:00",
+      "first_seen": "2026-12-11T07:55:41.178664+00:00",
+      "last_updated": "2026-12-11T07:55:41.178665+00:00",
       "headline": "Energy Drinks, Stimulant Supplements Linked to Higher Heart Risks in Young Adults",
       "summary": "New research suggests that caffeinated energy drinks and stimulant supplements are associated with significantly higher risks of serious heart problems in young adults. FG Trade/E+/Getty Images Energy drinks and stimulant supplements may be associated with significantly higher risks of serious heart problems in young…",
       "category": null,
@@ -2174,14 +1944,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-losing-weight-in-your-50s-may-protect-your-heart",
+      "id": "2026-12-11-losing-weight-in-your-50s-may-protect-your-heart",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.195017+00:00",
-      "last_updated": "2026-12-10T15:03:27.195019+00:00",
+      "first_seen": "2026-12-11T07:55:41.180299+00:00",
+      "last_updated": "2026-12-11T07:55:41.180301+00:00",
       "headline": "Losing Weight in Your 50s May Protect Your Heart Health Later in Life",
       "summary": "Losing weight during midlife may benefit cardiovascular health for years to come, researchers say. adamkaz/E+/Getty Images Adults who lost more than 5% of their body weight in their early 50s saw improved heart health later in life, according to a recent study. Participants’ blood pressure, “good” cholesterol and…",
       "category": null,
@@ -2213,14 +1983,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-obesity-in-your-20s-and-30s-may-increase-cancer",
+      "id": "2026-12-11-obesity-in-your-20s-and-30s-may-increase-cancer",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.196109+00:00",
-      "last_updated": "2026-12-10T15:03:27.196110+00:00",
+      "first_seen": "2026-12-11T07:55:41.181707+00:00",
+      "last_updated": "2026-12-11T07:55:41.181709+00:00",
       "headline": "Obesity in Your 20s and 30s May Increase Cancer Risk Later in Life",
       "summary": "New research shows that having obesity in your 20s and 30s may increase your risk of developing cancer before midlife. Anchiy · E+/Getty Young adults with obesity may face a higher risk of developing cancer before midlife compared to those at a moderate weight, according to new research. Cancer risk increased…",
       "category": null,
@@ -2252,14 +2022,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-3-therapies-that-may-help-reduce-breast-cancer-r",
+      "id": "2026-12-11-3-therapies-that-may-help-reduce-breast-cancer-r",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.185175+00:00",
-      "last_updated": "2026-12-10T15:03:27.185182+00:00",
+      "first_seen": "2026-12-11T07:55:41.167274+00:00",
+      "last_updated": "2026-12-11T07:55:41.167277+00:00",
       "headline": "3 Therapies That May Help Reduce Breast Cancer Recurrence Risk",
       "summary": "New hormone therapies and GLP-1s may help reduce breast cancer recurrence risk. Maskot · Maskot/Getty Giredestrant, a new hormone therapy, reduced the relative risk of breast cancer recurrence or death by 30% in people with early stage, hormone receptor-positive, HER2-negative breast cancer compared with standard…",
       "category": null,
@@ -2289,14 +2059,14 @@
         "therapy"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-dangerous-heightmaxxing-trend-has-teen-boys-turn",
+      "id": "2026-12-11-dangerous-heightmaxxing-trend-has-teen-boys-turn",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.185418+00:00",
-      "last_updated": "2026-12-10T15:03:27.185419+00:00",
+      "first_seen": "2026-12-11T07:55:41.167587+00:00",
+      "last_updated": "2026-12-11T07:55:41.167589+00:00",
       "headline": "Dangerous ‘Heightmaxxing’ Trend Has Teen Boys Turning to Cancer Drugs to Grow Taller",
       "summary": "The viral trend “heightmaxxing” has led teenage boys to take cancer drugs to increase their height. ridvan_celik · E+/Getty Some teenage boys are reportedly experimenting with erdafitinib to increase their height as part of a social media trend known as “heightmaxxing.” Erdafitinib is a prescription cancer drug that…",
       "category": null,
@@ -2326,14 +2096,14 @@
         "social media"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-next-gen-ai-system-seeks-to-improve-hiv-health-o",
+      "id": "2026-12-11-next-gen-ai-system-seeks-to-improve-hiv-health-o",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.186693+00:00",
-      "last_updated": "2026-12-10T15:03:27.186694+00:00",
+      "first_seen": "2026-12-11T07:55:41.169285+00:00",
+      "last_updated": "2026-12-11T07:55:41.169287+00:00",
       "headline": "Next-Gen AI System Seeks to Improve HIV Health Outcomes. Here's How It Works",
       "summary": "Researchers have developed an AI tool that could support doctors by providing quick, expert advice to help them make better decisions for their patients. The Good Brigade/DigitalVision/Getty Images Researchers are developing an agentic AI system that can assist doctors in treating HIV. They say it could help…",
       "category": null,
@@ -2363,14 +2133,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-can-glp-1s-like-ozempic-mounjaro-help-prevent-br",
+      "id": "2026-12-11-can-glp-1s-like-ozempic-mounjaro-help-prevent-br",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.186920+00:00",
-      "last_updated": "2026-12-10T15:03:27.186921+00:00",
+      "first_seen": "2026-12-11T07:55:41.169607+00:00",
+      "last_updated": "2026-12-11T07:55:41.169609+00:00",
       "headline": "Can GLP-1s Like Ozempic, Mounjaro Help Prevent Breast Cancer Recurrence?",
       "summary": "Research shows that GLP-1s may help reduce the risk of breast cancer recurrence in people with overweight and obesity. Ekaterina Demidova · Moment/Getty In people with overweight or obesity who’ve had breast cancer, GLP-1 medications were linked to a 27% lower risk of recurrence and a 23% lower risk of death from any…",
       "category": null,
@@ -2400,14 +2170,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-can-eating-peanuts-every-day-boost-brain-health",
+      "id": "2026-12-11-can-eating-peanuts-every-day-boost-brain-health",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.187707+00:00",
-      "last_updated": "2026-12-10T15:03:27.187708+00:00",
+      "first_seen": "2026-12-11T07:55:41.170685+00:00",
+      "last_updated": "2026-12-11T07:55:41.170687+00:00",
       "headline": "Can Eating Peanuts Every Day Boost Brain Health? Research Is a Mixed Bag",
       "summary": "Eating peanuts daily was linked to a change in how a memory-related brain region responded to insulin in a small trial. fcafotodigital/E+/Getty Images A small trial of 31 older adults found that daily peanuts may alter one brain-imaging measure of insulin response. However, the finding doesn’t indicate that peanuts…",
       "category": null,
@@ -2437,14 +2207,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-are-ultra-processed-foods-raising-your-risk-of-s",
+      "id": "2026-12-11-are-ultra-processed-foods-raising-your-risk-of-s",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.187975+00:00",
-      "last_updated": "2026-12-10T15:03:27.187976+00:00",
+      "first_seen": "2026-12-11T07:55:41.171049+00:00",
+      "last_updated": "2026-12-11T07:55:41.171050+00:00",
       "headline": "Are Ultra-Processed Foods Raising Your Risk of Stroke and Obesity?",
       "summary": "Research shows that a high intake of UPFs can increase your risk of stroke, obesity, and various other conditions. katerinasergeevna · E+/Getty Recent studies suggest that higher intake of ultra-processed foods (UPFs) may be linked to increased risks of stroke, heart disease, cancer, obesity, diabetes, and cognitive…",
       "category": null,
@@ -2474,14 +2244,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-root-to-tip-eating-are-you-missing-out-on-fiber",
+      "id": "2026-12-11-root-to-tip-eating-are-you-missing-out-on-fiber",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.188217+00:00",
-      "last_updated": "2026-12-10T15:03:27.188218+00:00",
+      "first_seen": "2026-12-11T07:55:41.171373+00:00",
+      "last_updated": "2026-12-11T07:55:41.171375+00:00",
       "headline": "‘Root-to-Tip’ Eating: Are You Missing Out on Fiber by Discarding Scraps?",
       "summary": "Eating typically discarded parts of fruits and vegetables could help boost your fiber intake. fcafotodigital · E+/Getty Peels, skins, seeds, and stalks of many fruits and vegetables contain significantly more fiber than the parts typically eaten — in some cases up to five times more, according to a study analyzing 12…",
       "category": null,
@@ -2511,14 +2281,14 @@
         "study"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-glp-1s-like-ozempic-may-boost-brain-health-but-c",
+      "id": "2026-12-11-glp-1s-like-ozempic-may-boost-brain-health-but-c",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.188636+00:00",
-      "last_updated": "2026-12-10T15:03:27.188637+00:00",
+      "first_seen": "2026-12-11T07:55:41.171937+00:00",
+      "last_updated": "2026-12-11T07:55:41.171938+00:00",
       "headline": "GLP-1s Like Ozempic May Boost Brain Health, But Can They Lower Dementia Risk?",
       "summary": "Research suggests that GLP-1 medications may positively affect brain health. Ekaterina Demidova · Moment/Getty A review in Science suggests glucagon-like peptide-1 (GLP-1) medications may be linked to better brain health. It’s still unclear whether they act directly on the brain or whether benefits stem from improved…",
       "category": null,
@@ -2548,14 +2318,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-two-thirds-of-dementia-content-on-tiktok-is-misl",
+      "id": "2026-12-11-two-thirds-of-dementia-content-on-tiktok-is-misl",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.188882+00:00",
-      "last_updated": "2026-12-10T15:03:27.188883+00:00",
+      "first_seen": "2026-12-11T07:55:41.172274+00:00",
+      "last_updated": "2026-12-11T07:55:41.172276+00:00",
       "headline": "Two-Thirds of Dementia Content On TikTok Is Misleading, Researchers Say",
       "summary": "New research suggests that two-thirds (66.4%) of TikTok videos with dementia advice contained misleading information. Richard Drury/DigitalVision/Getty Images A new survey found that about two-thirds of dementia advice videos on TikTok contained inaccurate information. Researchers report that 44% of the creators…",
       "category": null,
@@ -2585,14 +2355,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-letter-from-the-editor-in-chief-what-a-missed-de",
+      "id": "2026-12-11-letter-from-the-editor-in-chief-what-a-missed-de",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.191088+00:00",
-      "last_updated": "2026-12-10T15:03:27.191089+00:00",
+      "first_seen": "2026-12-11T07:55:41.175208+00:00",
+      "last_updated": "2026-12-11T07:55:41.175210+00:00",
       "headline": "Letter from the Editor-in-Chief: What a Missed Deadline Taught Me About Switching Off",
       "summary": "Healthline Editor-in-Chief Robin Hough and his wife enjoy time outdoors during a weekend getaway. Photo by Robin Hough Switching off from work is hard for many of us, but research suggests vacation has a strong effect on well-being, and that genuinely not thinking about work while you’re away may be among the…",
       "category": null,
@@ -2622,14 +2392,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-plant-based-milk-alternatives-may-not-give-you-e",
+      "id": "2026-12-11-plant-based-milk-alternatives-may-not-give-you-e",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.192565+00:00",
-      "last_updated": "2026-12-10T15:03:27.192566+00:00",
+      "first_seen": "2026-12-11T07:55:41.177151+00:00",
+      "last_updated": "2026-12-11T07:55:41.177153+00:00",
       "headline": "Plant-Based Milk Alternatives May Not Give You Enough Iodine. Here’s Why That Matters",
       "summary": "Recent research shows that swapping dairy for plant-based alternatives may reduce your iodine intake. Tanja Ivanova · Moment/Getty Most plant-based milk, yogurt, and cheese alternatives aren’t fortified with iodine, which may lead to iodine inadequacy if you replace even 20% of your dairy intake with these products.…",
       "category": null,
@@ -2659,14 +2429,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-mammograms-may-offer-early-insight-into-cardiova",
+      "id": "2026-12-11-mammograms-may-offer-early-insight-into-cardiova",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.192768+00:00",
-      "last_updated": "2026-12-10T15:03:27.192769+00:00",
+      "first_seen": "2026-12-11T07:55:41.177431+00:00",
+      "last_updated": "2026-12-11T07:55:41.177432+00:00",
       "headline": "Mammograms May Offer Early Insight Into Cardiovascular Disease",
       "summary": "Breast arterial calcification (BAC), which is detected on mammograms, may indicate a potential risk of cardiovascular disease. Tom Werner/DigitalVision/Getty Images Mammograms may do more than detect breast cancer — the routine X-ray check may also offer insight into heart health. Research shows that breast arterial…",
       "category": null,
@@ -2696,14 +2466,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-ferritin-face-what-low-iron-actually-does-and-do",
+      "id": "2026-12-11-ferritin-face-what-low-iron-actually-does-and-do",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.192977+00:00",
-      "last_updated": "2026-12-10T15:03:27.192978+00:00",
+      "first_seen": "2026-12-11T07:55:41.177709+00:00",
+      "last_updated": "2026-12-11T07:55:41.177710+00:00",
       "headline": "‘Ferritin Face’: What Low Iron Actually Does (and Doesn't Do) to Your Appearance",
       "summary": "Reports on social media suggest a phenomenon coined “ferritin face” could indicate iron deficiency. fotostorm · E+/Getty Reports of “ferritin face” on social media suggest that certain facial changes could indicate that you’re low in iron. Low iron levels may cause subtle changes in appearance, but these signs alone…",
       "category": null,
@@ -2733,14 +2503,14 @@
         "social media"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-new-food-pyramid-puts-healthy-carbs-and-plant-ba",
+      "id": "2026-12-11-new-food-pyramid-puts-healthy-carbs-and-plant-ba",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.193391+00:00",
-      "last_updated": "2026-12-10T15:03:27.193392+00:00",
+      "first_seen": "2026-12-11T07:55:41.178219+00:00",
+      "last_updated": "2026-12-11T07:55:41.178221+00:00",
       "headline": "New Food Pyramid Puts Healthy Carbs and Plant-Based Foods First",
       "summary": "Nutrition experts have released a new international food pyramid that focuses on healthy carbs and plant-based foods. Kinga Krzeminska · Moment/Getty A new international food pyramid developed by 22 nutrition experts emphasizes plant-based foods, healthier fats, and high fiber carbohydrates. Unlike the updated U.S.…",
       "category": null,
@@ -2770,14 +2540,14 @@
         "nutrition"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-healthier-salt-substitute-may-prevent-millions-o",
+      "id": "2026-12-11-healthier-salt-substitute-may-prevent-millions-o",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.193969+00:00",
-      "last_updated": "2026-12-10T15:03:27.193970+00:00",
+      "first_seen": "2026-12-11T07:55:41.178949+00:00",
+      "last_updated": "2026-12-11T07:55:41.178950+00:00",
       "headline": "Healthier Salt Substitute May Prevent Millions of Deaths From Heart Disease",
       "summary": "New research suggests a healthier form of salt could prevent more than 10 million new cases of heart and kidney disease worldwide each year. Eva-Katalin/E+/Getty Images Swapping regular table salt for potassium-enriched salt could prevent nearly 105,000 U.S. deaths a year and millions of deaths globally, according to…",
       "category": null,
@@ -2807,14 +2577,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     },
     {
-      "id": "2026-12-10-how-non-dairy-creamers-doubled-coffee-s-calories",
+      "id": "2026-12-11-how-non-dairy-creamers-doubled-coffee-s-calories",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-10T15:03:27.195615+00:00",
-      "last_updated": "2026-12-10T15:03:27.195617+00:00",
+      "first_seen": "2026-12-11T07:55:41.181070+00:00",
+      "last_updated": "2026-12-11T07:55:41.181071+00:00",
       "headline": "How Non-Dairy Creamers Doubled Coffee’s Calories For Many Americans",
       "summary": "Recent research shows that additions to coffee have increased its calorie content by 40%. Boy_Anupong · Moment/Getty The average number of calories U.S. adults consumed from coffee beverages increased by nearly 40% between 2003 and 2018, rising from 43 to 60 calories per day, even as the amount of coffee consumed…",
       "category": null,
@@ -2844,7 +2614,7 @@
         "research"
       ],
       "generated": [],
-      "is_new": false
+      "is_new": true
     }
   ]
 }
