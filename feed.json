@@ -1,14 +1,14 @@
 {
   "meta": {
     "pack": "wellness-genz",
-    "generated_at": "2026-12-28T00:36:35.147554+00:00",
-    "live_count": 37,
+    "generated_at": "2026-12-28T07:44:41.884545+00:00",
+    "live_count": 35,
     "schema_version": 1,
     "pipeline": "fetch_feed.py (no-AI)",
     "dead_feeds": [],
     "stats": {
       "fetched": 392,
-      "kept": 37,
+      "kept": 35,
       "feeds_ok": 12,
       "feeds_dead": 0
     }
@@ -18,8 +18,8 @@
       "id": "2026-12-27-hardly-anyone-uses-this-surprisingly-simple-way",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:33.031436+00:00",
-      "last_updated": "2026-12-28T00:36:33.031445+00:00",
+      "first_seen": "2026-12-28T07:44:39.681235+00:00",
+      "last_updated": "2026-12-28T07:44:39.681244+00:00",
       "headline": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
       "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
       "category": null,
@@ -55,8 +55,8 @@
       "id": "2026-12-27-get-stronger-in-2027-sign-up-for-our-5-day-guide",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:32.366161+00:00",
-      "last_updated": "2026-12-28T00:36:32.366170+00:00",
+      "first_seen": "2026-12-28T07:44:38.517940+00:00",
+      "last_updated": "2026-12-28T07:44:38.517949+00:00",
       "headline": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
       "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
       "category": null,
@@ -92,8 +92,8 @@
       "id": "2026-12-26-no-colonoscopy-needed-new-stool-test-detects-90",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:33.031567+00:00",
-      "last_updated": "2026-12-28T00:36:33.031570+00:00",
+      "first_seen": "2026-12-28T07:44:39.681357+00:00",
+      "last_updated": "2026-12-28T07:44:39.681360+00:00",
       "headline": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
       "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
       "category": null,
@@ -129,8 +129,8 @@
       "id": "2026-12-26-inside-the-troubled-mind-behind-modern-anthropol",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:33.705355+00:00",
-      "last_updated": "2026-12-28T00:36:33.705363+00:00",
+      "first_seen": "2026-12-28T07:44:40.459707+00:00",
+      "last_updated": "2026-12-28T07:44:40.459715+00:00",
       "headline": "Inside the troubled mind behind modern anthropology",
       "summary": "Living among Kiriwinians in the 1910s, Bronislaw Malinowski abandoned his faith in “pure fact” while battling loneliness, anxiety and his own contradictions",
       "category": null,
@@ -168,8 +168,8 @@
       "id": "2026-12-25-scientists-find-a-surprisingly-effective-way-to",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:33.031789+00:00",
-      "last_updated": "2026-12-28T00:36:33.031793+00:00",
+      "first_seen": "2026-12-28T07:44:39.681538+00:00",
+      "last_updated": "2026-12-28T07:44:39.681540+00:00",
       "headline": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
       "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also…",
       "category": null,
@@ -205,8 +205,8 @@
       "id": "2026-12-25-open-the-window-afterwards-how-festive-candles-a",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:32.505244+00:00",
-      "last_updated": "2026-12-28T00:36:32.505254+00:00",
+      "first_seen": "2026-12-28T07:44:38.908127+00:00",
+      "last_updated": "2026-12-28T07:44:38.908138+00:00",
       "headline": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
       "summary": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air qualityHad the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks of aromatic tree resin. From festive room sprays…",
       "category": null,
@@ -242,8 +242,8 @@
       "id": "2026-12-25-ozempic-may-become-less-effective-every-time-you",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:33.031933+00:00",
-      "last_updated": "2026-12-28T00:36:33.031936+00:00",
+      "first_seen": "2026-12-28T07:44:39.681682+00:00",
+      "last_updated": "2026-12-28T07:44:39.681685+00:00",
       "headline": "Ozempic may become less effective every time you stop and restart it",
       "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently…",
       "category": null,
@@ -276,85 +276,11 @@
       "is_new": false
     },
     {
-      "id": "2026-12-25-why-does-christmas-dinner-make-you-sleepy",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-28T00:36:32.733422+00:00",
-      "last_updated": "2026-12-28T00:36:32.733431+00:00",
-      "headline": "Why does Christmas dinner make you sleepy?",
-      "summary": "BBC health correspondent James Gallagher explains why such a large meal can leave your eyelids feeling heavy.",
-      "category": null,
-      "topic_tags": [
-        "sleep"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.bbc.co.uk/news/videos/c699e299y9vjo?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: BBC Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-25T06:24:02+00:00"
-      },
-      "keyword_hits": [
-        "sleep"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
-      "id": "2026-12-25-a-common-dietary-fat-may-be-fueling-chronic-itch",
-      "status": "new",
-      "pinned": false,
-      "first_seen": "2026-12-28T00:36:33.032408+00:00",
-      "last_updated": "2026-12-28T00:36:33.032411+00:00",
-      "headline": "A common dietary fat may be fueling chronic itching",
-      "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
-      "category": null,
-      "topic_tags": [
-        "diet"
-      ],
-      "angle_tag": "unscored",
-      "angle_line": null,
-      "angle_authenticity": null,
-      "sources": [
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
-          "outlet": "ScienceDaily — Health",
-          "tier": 2,
-          "role": "origin"
-        }
-      ],
-      "verification": "Source pre-vetted (Tier 2 feed: ScienceDaily — Health)",
-      "caveats": null,
-      "score": 5.9,
-      "score_breakdown": {
-        "source_strength": 7,
-        "keyword_relevance": 5,
-        "published": "2026-12-25T03:27:26+00:00"
-      },
-      "keyword_hits": [
-        "diet"
-      ],
-      "generated": [],
-      "is_new": false
-    },
-    {
       "id": "2026-12-28-perimenopause-symptoms-may-start-earlier-for-som",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.903679+00:00",
-      "last_updated": "2026-12-28T00:36:34.903682+00:00",
+      "first_seen": "2026-12-28T07:44:41.690701+00:00",
+      "last_updated": "2026-12-28T07:44:41.690703+00:00",
       "headline": "Perimenopause Symptoms May Start Earlier for Some Women. How to Find Relief",
       "summary": "Researchers say that menopause symptoms like hot flashes and mood changes may begin earlier for some women. Olga Pankova/Moment/Getty Images A new study found that menopause symptoms like hot flashes may start before perimenopause. Researchers report that symptoms related to perimenopause and menopause, like anxiety…",
       "category": null,
@@ -388,14 +314,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-tirzepatide-less-effective-in-real-world-than-in",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.899493+00:00",
-      "last_updated": "2026-12-28T00:36:34.899497+00:00",
+      "first_seen": "2026-12-28T07:44:41.687038+00:00",
+      "last_updated": "2026-12-28T07:44:41.687041+00:00",
       "headline": "Tirzepatide Less Effective in ‘Real World’ Than In Trials. What You Can Do About It",
       "summary": "Researchers say that weight loss results seen in clinical trials may differ from those observed in real-world settings. Christoph Reichwein/Getty Images A new study found that “real-world” weight loss from tirzepatide may not match the levels seen in clinical trials. Researchers report that the average body weight…",
       "category": null,
@@ -427,14 +353,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-getting-more-exercise-after-menopause-may-help-y",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.900689+00:00",
-      "last_updated": "2026-12-28T00:36:34.900692+00:00",
+      "first_seen": "2026-12-28T07:44:41.688094+00:00",
+      "last_updated": "2026-12-28T07:44:41.688096+00:00",
       "headline": "Getting More Exercise After Menopause May Help You Sleep Better",
       "summary": "Research shows that physical activity may help postmenopausal women get more deep sleep. ArtistGNDphotography · E+/Getty A recent observational study found that moderate or high physical activity is associated with about a 4% increase in deep sleep among postmenopausal women. Menopause can disrupt sleep because…",
       "category": null,
@@ -470,14 +396,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-obesity-linked-to-increased-perimenopause-sympto",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.908522+00:00",
-      "last_updated": "2026-12-28T00:36:34.908525+00:00",
+      "first_seen": "2026-12-28T07:44:41.694826+00:00",
+      "last_updated": "2026-12-28T07:44:41.694829+00:00",
       "headline": "Obesity Linked to Increased Perimenopause Symptoms, Like Night Sweats, Hot Flashes",
       "summary": "Research shows that a higher BMI may increase physical symptoms of perimenopause. Dmitrii Marchenko · Moment/Getty A study of nearly 2,000 women found that obesity was linked to more severe perimenopause symptoms, particularly physical symptoms. Anxiety and depression were more strongly associated with overall symptom…",
       "category": null,
@@ -513,14 +439,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-mind-games-my-secret-to-enjoying-coffee-without",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.915645+00:00",
-      "last_updated": "2026-12-28T00:36:34.915648+00:00",
+      "first_seen": "2026-12-28T07:44:41.700994+00:00",
+      "last_updated": "2026-12-28T07:44:41.700997+00:00",
       "headline": "Mind Games: My ‘Secret’ to Enjoying Coffee Without Anxiety",
       "summary": "Adding L-theanine to your morning coffee could help relieve caffeine-induced side effects like anxiety and jitters. Oleg Breslavtsev/Moment/Getty Images This article is part of a mental health content series called “Mind Games,” in which Healthline editor Morgan Mandriota draws on personal experience and research to…",
       "category": null,
@@ -554,14 +480,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-high-fat-diet-linked-to-higher-colon-cancer-risk",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.918855+00:00",
-      "last_updated": "2026-12-28T00:36:34.918857+00:00",
+      "first_seen": "2026-12-28T07:44:41.703996+00:00",
+      "last_updated": "2026-12-28T07:44:41.704000+00:00",
       "headline": "High Fat Diet Linked to Higher Colon Cancer Risk, Early Research Shows",
       "summary": "Preliminary research suggests that a high fat diet may be linked to colon cancer development. LauriPatterson/E+/Getty Images Researchers say findings from a mouse study indicate that a high fat diet may increase the risk of colon cancer. The findings suggest that certain fats can alter intestinal stem cells and…",
       "category": null,
@@ -595,14 +521,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-nearly-1-in-10-people-live-with-lower-back-pain",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.905068+00:00",
-      "last_updated": "2026-12-28T00:36:34.905072+00:00",
+      "first_seen": "2026-12-28T07:44:41.691811+00:00",
+      "last_updated": "2026-12-28T07:44:41.691814+00:00",
       "headline": "Nearly 1 in 10 People Live With Lower Back Pain. How to Find Relief",
       "summary": "More people are experiencing lower back pain globally, with women disproportionately affected. AJ_Watt/E+/Getty Images A new study indicates that lower back pain has increased significantly worldwide over the past three decades. The researchers say that the rise in back pain has affected women more than men. The trend…",
       "category": null,
@@ -634,14 +560,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-1-in-3-infants-diagnosed-with-peanut-allergy-may",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.919272+00:00",
-      "last_updated": "2026-12-28T00:36:34.919274+00:00",
+      "first_seen": "2026-12-28T07:44:41.704382+00:00",
+      "last_updated": "2026-12-28T07:44:41.704384+00:00",
       "headline": "1 in 3 Infants Diagnosed With Peanut Allergy May Not Have the Condition",
       "summary": "Researchers say that an “oral food challenge” could help avoid unnecessary treatment for peanut allergies. Lauri Patterson/E+/Getty Images Over a third of infants with suspected peanut allergies did not react to peanut in an oral food challenge, according to a new study. The researchers say a history of a reaction or…",
       "category": null,
@@ -673,14 +599,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-your-sleep-schedule-duration-light-exposure-can",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.898660+00:00",
-      "last_updated": "2026-12-28T00:36:34.898668+00:00",
+      "first_seen": "2026-12-28T07:44:41.686252+00:00",
+      "last_updated": "2026-12-28T07:44:41.686259+00:00",
       "headline": "Your Sleep Schedule, Duration, Light Exposure Can Affect Your Heart Health",
       "summary": "Research shows that your sleep schedule, duration, and nighttime light exposure may affect your heart health. skynesher · E+/Getty Preliminary research suggests irregular bedtimes and inconsistent sleep duration may be linked to a higher risk of heart attack, stroke, and heart failure. Sleeping 9 or more hours a day…",
       "category": null,
@@ -712,14 +638,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-healthy-plant-based-eating-linked-to-up-to-18-lo",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.899874+00:00",
-      "last_updated": "2026-12-28T00:36:34.899877+00:00",
+      "first_seen": "2026-12-28T07:44:41.687355+00:00",
+      "last_updated": "2026-12-28T07:44:41.687357+00:00",
       "headline": "Healthy Plant-Based Eating Linked to Up to 18% Lower Heart Disease Risk, Even With Processed Staples",
       "summary": "A healthy plant-based diet may help lower the risk of heart disease and diabetes, regardless of the presence of UPFs. fcafotodigital · E+/Getty In a large observational study, people who most closely followed a plant-based diet had a 14% to 18% lower risk of heart disease. The study showed that they also had a 33% to…",
       "category": null,
@@ -751,14 +677,14 @@
         "study"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-cardiovascular-disease-unhealthy-diet-linked-to",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.901477+00:00",
-      "last_updated": "2026-12-28T00:36:34.901480+00:00",
+      "first_seen": "2026-12-28T07:44:41.688792+00:00",
+      "last_updated": "2026-12-28T07:44:41.688795+00:00",
       "headline": "Cardiovascular Disease: Unhealthy Diet Linked to Millions of Preventable Deaths",
       "summary": "Too much salt and not enough fruit may be driving disease-related death risk, according to a global study. GMVozd/E+/Getty Images A large global study estimates that unhealthy diets were associated with about 7.34 million deaths in 2023. Cardiovascular disease accounted for the largest share, at roughly 5.9 million…",
       "category": null,
@@ -790,14 +716,14 @@
         "study"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-mind-games-birthdays-aren-t-always-happy-here-s",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.902939+00:00",
-      "last_updated": "2026-12-28T00:36:34.902942+00:00",
+      "first_seen": "2026-12-28T07:44:41.690052+00:00",
+      "last_updated": "2026-12-28T07:44:41.690054+00:00",
       "headline": "‘Mind Games’: Birthdays Aren’t Always Happy. Here’s How I Cope",
       "summary": "If birthdays are less than happy for you, you’re not alone. These expert-backed tips can help you cope with depression around your birthday. Anastasiia Sienotova/Moment/Getty Images This article is part of a mental health content series called “Mind Games,” in which Healthline editor Morgan Mandriota draws on personal…",
       "category": null,
@@ -829,14 +755,14 @@
         "mental health"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-planning-to-stop-taking-a-glp-1-here-s-how-to-ma",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.914907+00:00",
-      "last_updated": "2026-12-28T00:36:34.914910+00:00",
+      "first_seen": "2026-12-28T07:44:41.700358+00:00",
+      "last_updated": "2026-12-28T07:44:41.700361+00:00",
       "headline": "Planning to Stop Taking a GLP-1? Here’s How to Maintain Weight Loss",
       "summary": "Research shows that having an “exit strategy” after stopping at GLP-1 can help maintain your weight loss. coldsnowstorm · E+/Getty A Cleveland Clinic study found that bariatric surgery and switching GLP-1 medications were associated with greater weight loss than discontinuing treatment entirely. After two years,…",
       "category": null,
@@ -868,14 +794,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-does-menopausal-hormone-therapy-lower-dementia-r",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.917095+00:00",
-      "last_updated": "2026-12-28T00:36:34.917098+00:00",
+      "first_seen": "2026-12-28T07:44:41.702241+00:00",
+      "last_updated": "2026-12-28T07:44:41.702244+00:00",
       "headline": "Does Menopausal Hormone Therapy Lower Dementia Risk? Timing and Genetics May Hold the Answer",
       "summary": "Recent research shows that MHT may be associated with better brain health later in life. SDI Productions · E+/Getty A longer reproductive life span, particularly later menopause, was associated with fewer signs of small-vessel disease in the brain, including approximately 8% lower odds of having multiple disease…",
       "category": null,
@@ -907,14 +833,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-how-gut-bacteria-shape-responses-to-fiber-supple",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.900228+00:00",
-      "last_updated": "2026-12-28T00:36:34.900230+00:00",
+      "first_seen": "2026-12-28T07:44:41.687699+00:00",
+      "last_updated": "2026-12-28T07:44:41.687701+00:00",
       "headline": "How Gut Bacteria Shape Responses to Fiber Supplements",
       "summary": "Fiber supplements may help increase fullness and improve gut health. Viktoriya Skorikova · Moment/Getty In a six-week randomized trial of adults with overweight or obesity, three types of fiber supplements increased feelings of fullness between meals and improved some markers of gut health. However, the supplements…",
       "category": null,
@@ -944,14 +870,14 @@
         "gut"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-fda-expands-approval-of-oral-glp-1-foundayo-for",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.902387+00:00",
-      "last_updated": "2026-12-28T00:36:34.902390+00:00",
+      "first_seen": "2026-12-28T07:44:41.689563+00:00",
+      "last_updated": "2026-12-28T07:44:41.689565+00:00",
       "headline": "FDA Expands Approval of Oral GLP-1 Foundayo for Type 2 Diabetes Treatment",
       "summary": "Foundayo effectively lowered blood sugar levels in five clinical trials funded by Eli Lilly and Company, Michael Siluk/Getty Images Federal regulators have approved the use of Foundayo, a GLP-1 medication in pill form, as a treatment for type 2 diabetes in adults. Researchers report that Foundayo was effective in…",
       "category": null,
@@ -981,14 +907,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-mediterranean-diet-associated-with-reduced-belly",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.899028+00:00",
-      "last_updated": "2026-12-28T00:36:34.899031+00:00",
+      "first_seen": "2026-12-28T07:44:41.686602+00:00",
+      "last_updated": "2026-12-28T07:44:41.686605+00:00",
       "headline": "Mediterranean Diet Associated With Reduced Belly Fat. Does Fasting Make A Difference?",
       "summary": "A small trial showed that eating a Mediterranean diet may lower visceral and liver fat. AleksandarGeorgiev · E+/Getty A Mediterranean diet reduced visceral fat in a small 4-month trial among people with metabolic dysfunction-associated steatotic liver disease (MASLD). Adding intermittent fasting didn’t produce a…",
       "category": null,
@@ -1018,14 +944,14 @@
         "diet"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-doctors-explain-what-s-really-behind-the-mystery",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.903287+00:00",
-      "last_updated": "2026-12-28T00:36:34.903289+00:00",
+      "first_seen": "2026-12-28T07:44:41.690355+00:00",
+      "last_updated": "2026-12-28T07:44:41.690357+00:00",
       "headline": "Doctors Explain What’s Really Behind the ‘Mystery Virus’ Going Around",
       "summary": "The “mystery virus” circulating on social media may simply be a respiratory virus that isn’t detected by tests, say doctors. LordHenriVoton · E+/Getty The so-called “mystery virus” making headlines is more likely a known respiratory infection that routine COVID-19 and flu tests may not detect than a new virus. At-home…",
       "category": null,
@@ -1055,14 +981,14 @@
         "social media"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-3-therapies-that-may-help-reduce-breast-cancer-r",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.907324+00:00",
-      "last_updated": "2026-12-28T00:36:34.907328+00:00",
+      "first_seen": "2026-12-28T07:44:41.693780+00:00",
+      "last_updated": "2026-12-28T07:44:41.693783+00:00",
       "headline": "3 Therapies That May Help Reduce Breast Cancer Recurrence Risk",
       "summary": "New hormone therapies and GLP-1s may help reduce breast cancer recurrence risk. Maskot · Maskot/Getty Giredestrant, a new hormone therapy, reduced the relative risk of breast cancer recurrence or death by 30% in people with early stage, hormone receptor-positive, HER2-negative breast cancer compared with standard…",
       "category": null,
@@ -1092,14 +1018,14 @@
         "therapy"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-dangerous-heightmaxxing-trend-has-teen-boys-turn",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.907731+00:00",
-      "last_updated": "2026-12-28T00:36:34.907734+00:00",
+      "first_seen": "2026-12-28T07:44:41.694121+00:00",
+      "last_updated": "2026-12-28T07:44:41.694123+00:00",
       "headline": "Dangerous ‘Heightmaxxing’ Trend Has Teen Boys Turning to Cancer Drugs to Grow Taller",
       "summary": "The viral trend “heightmaxxing” has led teenage boys to take cancer drugs to increase their height. ridvan_celik · E+/Getty Some teenage boys are reportedly experimenting with erdafitinib to increase their height as part of a social media trend known as “heightmaxxing.” Erdafitinib is a prescription cancer drug that…",
       "category": null,
@@ -1129,14 +1055,14 @@
         "social media"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-next-gen-ai-system-seeks-to-improve-hiv-health-o",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.909986+00:00",
-      "last_updated": "2026-12-28T00:36:34.909989+00:00",
+      "first_seen": "2026-12-28T07:44:41.696078+00:00",
+      "last_updated": "2026-12-28T07:44:41.696081+00:00",
       "headline": "Next-Gen AI System Seeks to Improve HIV Health Outcomes. Here's How It Works",
       "summary": "Researchers have developed an AI tool that could support doctors by providing quick, expert advice to help them make better decisions for their patients. The Good Brigade/DigitalVision/Getty Images Researchers are developing an agentic AI system that can assist doctors in treating HIV. They say it could help…",
       "category": null,
@@ -1166,14 +1092,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-can-glp-1s-like-ozempic-mounjaro-help-prevent-br",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.910396+00:00",
-      "last_updated": "2026-12-28T00:36:34.910398+00:00",
+      "first_seen": "2026-12-28T07:44:41.696432+00:00",
+      "last_updated": "2026-12-28T07:44:41.696435+00:00",
       "headline": "Can GLP-1s Like Ozempic, Mounjaro Help Prevent Breast Cancer Recurrence?",
       "summary": "Research shows that GLP-1s may help reduce the risk of breast cancer recurrence in people with overweight and obesity. Ekaterina Demidova · Moment/Getty In people with overweight or obesity who’ve had breast cancer, GLP-1 medications were linked to a 27% lower risk of recurrence and a 23% lower risk of death from any…",
       "category": null,
@@ -1203,14 +1129,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-can-eating-peanuts-every-day-boost-brain-health",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.911823+00:00",
-      "last_updated": "2026-12-28T00:36:34.911826+00:00",
+      "first_seen": "2026-12-28T07:44:41.697697+00:00",
+      "last_updated": "2026-12-28T07:44:41.697700+00:00",
       "headline": "Can Eating Peanuts Every Day Boost Brain Health? Research Is a Mixed Bag",
       "summary": "Eating peanuts daily was linked to a change in how a memory-related brain region responded to insulin in a small trial. fcafotodigital/E+/Getty Images A small trial of 31 older adults found that daily peanuts may alter one brain-imaging measure of insulin response. However, the finding doesn’t indicate that peanuts…",
       "category": null,
@@ -1240,14 +1166,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-are-ultra-processed-foods-raising-your-risk-of-s",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.912314+00:00",
-      "last_updated": "2026-12-28T00:36:34.912317+00:00",
+      "first_seen": "2026-12-28T07:44:41.698129+00:00",
+      "last_updated": "2026-12-28T07:44:41.698131+00:00",
       "headline": "Are Ultra-Processed Foods Raising Your Risk of Stroke and Obesity?",
       "summary": "Research shows that a high intake of UPFs can increase your risk of stroke, obesity, and various other conditions. katerinasergeevna · E+/Getty Recent studies suggest that higher intake of ultra-processed foods (UPFs) may be linked to increased risks of stroke, heart disease, cancer, obesity, diabetes, and cognitive…",
       "category": null,
@@ -1277,14 +1203,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-root-to-tip-eating-are-you-missing-out-on-fiber",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.912764+00:00",
-      "last_updated": "2026-12-28T00:36:34.912767+00:00",
+      "first_seen": "2026-12-28T07:44:41.698510+00:00",
+      "last_updated": "2026-12-28T07:44:41.698513+00:00",
       "headline": "‘Root-to-Tip’ Eating: Are You Missing Out on Fiber by Discarding Scraps?",
       "summary": "Eating typically discarded parts of fruits and vegetables could help boost your fiber intake. fcafotodigital · E+/Getty Peels, skins, seeds, and stalks of many fruits and vegetables contain more fiber than the parts typically eaten — in some cases up to five times more, according to a study analyzing 12 produce types.…",
       "category": null,
@@ -1314,14 +1240,14 @@
         "study"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-glp-1s-like-ozempic-may-boost-brain-health-but-c",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.913529+00:00",
-      "last_updated": "2026-12-28T00:36:34.913532+00:00",
+      "first_seen": "2026-12-28T07:44:41.699183+00:00",
+      "last_updated": "2026-12-28T07:44:41.699185+00:00",
       "headline": "GLP-1s Like Ozempic May Boost Brain Health, But Can They Lower Dementia Risk?",
       "summary": "Research suggests that GLP-1 medications may positively affect brain health. Ekaterina Demidova · Moment/Getty A review in Science suggests glucagon-like peptide-1 (GLP-1) medications may be linked to better brain health. It’s still unclear whether they act directly on the brain or whether benefits stem from improved…",
       "category": null,
@@ -1351,14 +1277,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-two-thirds-of-dementia-content-on-tiktok-is-misl",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.913989+00:00",
-      "last_updated": "2026-12-28T00:36:34.913992+00:00",
+      "first_seen": "2026-12-28T07:44:41.699565+00:00",
+      "last_updated": "2026-12-28T07:44:41.699567+00:00",
       "headline": "Two-Thirds of Dementia Content On TikTok Is Misleading, Researchers Say",
       "summary": "New research suggests that two-thirds (66.4%) of TikTok videos with dementia advice contained misleading information. Richard Drury/DigitalVision/Getty Images A new survey found that about two-thirds of dementia advice videos on TikTok contained inaccurate information. Researchers report that 44% of the creators…",
       "category": null,
@@ -1388,14 +1314,14 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2026-12-28-letter-from-the-editor-in-chief-what-a-missed-de",
       "status": "new",
       "pinned": false,
-      "first_seen": "2026-12-28T00:36:34.917894+00:00",
-      "last_updated": "2026-12-28T00:36:34.917897+00:00",
+      "first_seen": "2026-12-28T07:44:41.702978+00:00",
+      "last_updated": "2026-12-28T07:44:41.702981+00:00",
       "headline": "Letter from the Editor-in-Chief: What a Missed Deadline Taught Me About Switching Off",
       "summary": "Healthline Editor-in-Chief Robin Hough and his wife enjoy time outdoors during a weekend getaway. Photo by Robin Hough Switching off from work is hard for many of us, but research suggests vacation has a strong effect on well-being, and that genuinely not thinking about work while you’re away may be among the…",
       "category": null,
@@ -1425,7 +1351,7 @@
         "research"
       ],
       "generated": [],
-      "is_new": true
+      "is_new": false
     }
   ]
 }
